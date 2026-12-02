@@ -4627,5 +4627,550 @@
                 "correct": [0]
             }
         ]
-    }   
-}
+    },{
+  "obecna_didaktika": {
+    "title": "Obecná didaktika",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Výukové cíle se mohou vztahovat k různým osobnostním oblastem žáka. Cíle afektivní jsou zaměřené:",
+        "options": [
+          "na rozvoj poznávacích procesů",
+          "na činnosti vyžadující nervosvalovou koordinaci",
+          "na utváření postojů a hodnotových orientací",
+          "na rozvoj motorických dovedností"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 2,
+        "question": "Revidovaná taxonomie cílů v kognitivní oblasti podle B. S. Blooma, která byla přepracovaná pod vedením L. W. Andersona a D. R. Krathwohla, v dimenzi znalostí obsahuje tyto kategorie:",
+        "options": [
+          "znalosti faktů, znalosti pojmů, znalosti postupů, znalosti emocí",
+          "znalosti hodnocení, znalosti pojmů, znalosti postupů, metakognitivní znalosti",
+          "znalosti faktů, znalosti pojmů, znalosti postupů, metakognitivní znalosti",
+          "znalosti hodnocení, znalosti pojmů, znalosti postupů, znalosti emocí"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 3,
+        "question": "Revidovaná taxonomie cílů v kognitivní oblasti podle B. S. Blooma, která byla přepracovaná pod vedením L. W. Andersona a D. R. Krathwohla, v dimenzi kognitivních procesů obsahuje tyto kategorie:",
+        "options": [
+          "zapamatovat si, reagovat, aplikovat, analyzovat, hodnotit, vytvářet",
+          "zapamatovat si, porozumět, aplikovat, analyzovat, syntetizovat, vytvářet",
+          "zapamatovat si, porozumět, aplikovat, analyzovat, hodnotit, vytvářet",
+          "zapamatovat si, porozumět, aplikovat, automatizovat, hodnotit, vytvářet"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 4,
+        "question": "Konzistence výukových cílů znamená, že:",
+        "options": [
+          "cíl je formulován v jazyce žákova výkonu",
+          "propojenost cílů vyučovací hodiny s vyššími cíli",
+          "vyučovací hodina má několik konkrétních cílů",
+          "cíl výuky je formulován jako učební cíl pro žáka"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 5,
+        "question": "Komplexní pojetí kurikula je vymezeno otázkami:",
+        "options": [
+          "proč, koho, čemu, jak, kdy, za jakých podmínek a s jakými očekávanými efekty vyučovat",
+          "proč, koho, jak, kdy, za jakých podmínek a s jakými očekávanými efekty vyučovat",
+          "proč, koho, čemu, jak, za jakých podmínek a s jakými očekávanými efekty vyučovat",
+          "koho, čemu, jak, kdy, za jakých podmínek a s jakými očekávanými efekty vyučovat"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 6,
+        "question": "Skryté kurikulum zahrnuje:",
+        "options": [
+          "poznatky, které jsou předávány v rámci plánovaných edukačních procesů",
+          "zkušenosti žáků v reálném životě školy, které nejsou postižitelné ve vzdělávacích programech",
+          "plánovaný způsob kontroly a hodnocení výsledků vzdělávacího procesu",
+          "cenzuru předávaných poznatků"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 7,
+        "question": "Mezi hlavní činitele určující obsah vzdělání nepatří:",
+        "options": [
+          "společenské potřeby",
+          "vývoj společenského poznání a praxe",
+          "rozvoj, možnosti, potřeby a zájmy žáka",
+          "výukové metody a organizace vyučování"
+        ],
+        "correct": [3]
+      },
+      {
+        "id": 8,
+        "question": "Organizační formu vyučování chápeme jako:",
+        "options": [
+          "učitelův vyučovací styl",
+          "způsob uspořádání vyučovacího procesu",
+          "požadavky učitele na žáky",
+          "způsob komunikace mezi žákem a učitelem"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 9,
+        "question": "Za organizační formu vyučování považujeme:",
+        "options": [
+          "individualizované vyučování",
+          "metody monologické",
+          "týmové vyučování",
+          "inscenační metodu"
+        ],
+        "correct": [0, 2]
+      },
+      {
+        "id": 10,
+        "question": "Za hlavní přednost frontálního vyučování považujeme:",
+        "options": [
+          "celoskupinovou působivost",
+          "aktivní zapojení žáka",
+          "nevýraznou individualizaci",
+          "diferencovaný přístup"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 11,
+        "question": "Mezi základní komponenty kooperativního vyučování patří:",
+        "options": [
+          "problémový výklad učitele",
+          "individuální práce žáka",
+          "týmové vyučování",
+          "pozitivní vzájemná závislost"
+        ],
+        "correct": [3]
+      },
+      {
+        "id": 12,
+        "question": "Týmové vyučování je:",
+        "options": [
+          "forma organizace součinnosti učitelů",
+          "forma organizace součinnosti žáků",
+          "projektová výuka",
+          "systém exkurzí"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 13,
+        "question": "Cílem individualizace výuky je snaha:",
+        "options": [
+          "respektovat individuální diference mezi žáky",
+          "aktivizovat žáka v procesu učení",
+          "o individuální inhibici procesu učení žáka",
+          "respektovat individuální zvláštnosti žáka"
+        ],
+        "correct": [0, 1, 3]
+      },
+      {
+        "id": 14,
+        "question": "Volbu vyučovací metody významně ovlivňuje/í:",
+        "options": [
+          "učební možnosti žáků a jejich osobnostní předpoklady",
+          "psychologické charakteristiky žáků a třídy jako celku",
+          "osobnost učitele",
+          "rodinná výchova žáka"
+        ],
+        "correct": [0, 1, 2]
+      },
+      {
+        "id": 15,
+        "question": "Vyučovací metodu můžeme popsat jako:",
+        "options": [
+          "proces transformace kurikula",
+          "zamýšlené změny v učení a rozvoji žáka",
+          "specifický způsob uspořádání činností učitele a žáků",
+          "konkrétní organizační rámec, v němž se uskutečňuje proces přetváření učiva"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 16,
+        "question": "Mezi tzv. monologické metody patří:",
+        "options": [
+          "výklad",
+          "přednáška",
+          "diskuze",
+          "rozhovor"
+        ],
+        "correct": [0, 1]
+      },
+      {
+        "id": 17,
+        "question": "Mezi názorně demonstrační metody patří:",
+        "options": [
+          "montážní a demontážní činnosti žáků",
+          "laboratorní práce",
+          "projekce statická a dynamická",
+          "praktické pracovní činnosti žáků"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 18,
+        "question": "Metody práce s textem mohou mít povahu:",
+        "options": [
+          "retrospektivní a produktivní",
+          "reproduktivní a produktivní",
+          "produktivní a dialogickou",
+          "reproduktivní a dialogickou"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 19,
+        "question": "Pro slovní hodnocení není charakteristické:",
+        "options": [
+          "zhodnocení žákova výkonu slovy místo klasifikačními stupni",
+          "vyjádření o dosažené úrovni žákova výkonu vzhledem k cíli vyučování a možnostem žáka",
+          "porovnávání žáků mezi sebou",
+          "posouzení žáka v jeho vlastním vývoji"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 20,
+        "question": "Mezi negativní atributy klasifikace nepatří, že:",
+        "options": [
+          "odvádí žáka od podstaty učení",
+          "přirozenou vnitřní motivaci žáka nahrazuje vnější motivací",
+          "vede k vyhýbání se neúspěchu nejrůznějšími prostředky",
+          "je nesporným symbolem úspěchu"
+        ],
+        "correct": [3]
+      },
+      {
+        "id": 21,
+        "question": "Cílem sumativního hodnocení není:",
+        "options": [
+          "poskytnout čas pro osvojení učiva, prodloužit čas pro učení",
+          "vyjádřit dosažení dlouhodobých cílů žáka",
+          "vyjádřit, jak se žákovi podařilo splnit cíle předmětu na konci daného období",
+          "závěrečné hodnocení žáka"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 22,
+        "question": "Informativní funkce hodnocení znamená, že:",
+        "options": [
+          "hodnocení formuje žáka k rozvoji jeho osobnosti",
+          "hodnocení motivuje žáka k dalšímu učení",
+          "prostřednictvím hodnocení se žák dozví, jakých výsledků dosáhl",
+          "hodnocení diferencuje žáky podle úspěšnosti"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 23,
+        "question": "Orientace na známku je jednou z příčin ztráty původního smyslu vyučování, kterým je:",
+        "options": [
+          "orientace na rozvoj poznávání",
+          "zaměření na školní výkon",
+          "vnější motivace žáka",
+          "diferenciace žáků ve třídě"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 24,
+        "question": "V rámci třídního managementu rozlišujeme proaktivní a reaktivní chování učitele. Efektivní vyučování vyžaduje:",
+        "options": [
+          "proaktivní chování učitele",
+          "reaktivní chování učitele",
+          "jak proaktivní, tak reaktivní chování učitele",
+          "žádná z výše uvedených variant odpovědí není správná"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 25,
+        "question": "Proaktivní chování učitele v oblasti třídního managementu indikuje aktivní rozhodovací proces učitele, který je charakterizován:",
+        "options": [
+          "pozitivní orientací na cíl",
+          "reaktivním chováním",
+          "záměrným plánováním",
+          "preventivním zaměřením"
+        ],
+        "correct": [0, 2, 3]
+      },
+      {
+        "id": 26,
+        "question": "Mezi čtyři základní pilíře v „Profilu inkluzivního učitele“ patří:",
+        "options": [
+          "respektování hodnoty diverzity žáků",
+          "formativní hodnocení žáků",
+          "osobní profesní rozvoj učitele",
+          "rozvoj osobnosti rodičů žáků"
+        ],
+        "correct": [0, 2]
+      },
+      {
+        "id": 27,
+        "question": "Mezi hlavní činitele určující obsah vzdělání patří:",
+        "options": [
+          "společenské potřeby",
+          "vývoj společenského poznání a praxe",
+          "hodnocení žáka",
+          "výukové metody a organizace vyučování"
+        ],
+        "correct": [0, 1]
+      },
+      {
+        "id": 28,
+        "question": "Výukové cíle se mohou vztahovat k různým osobnostním oblastem žáka. Cíle psychomotorické jsou zaměřené:",
+        "options": [
+          "na rozvoj poznávacích procesů",
+          "na činnosti vyžadující nervosvalovou koordinaci",
+          "na utváření postojů a hodnotových orientací",
+          "na rozvoj kognitivních dovedností"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 29,
+        "question": "Mezi negativní jevy v souvislosti se školním hodnocením patří:",
+        "options": [
+          "subjektivita hodnocení",
+          "jeho relativně nízká reliabilita (spolehlivost)",
+          "fetišizace známky",
+          "známka jako nejdůležitější zdroj motivace k učební činnosti"
+        ],
+        "correct": [0, 1, 2]
+      },
+      {
+        "id": 30,
+        "question": "Za organizační formu vyučování považujeme:",
+        "options": [
+          "skupinové vyučování",
+          "brainstorming",
+          "týmové vyučování",
+          "párové vyučování"
+        ],
+        "correct": [0, 2, 3]
+      },
+      {
+        "id": 31,
+        "question": "Jedním z pilířů v „Profilu inkluzivního učitele“ je „Podpora všech žáků“, která zahrnuje:",
+        "options": [
+          "posílení akademického, praktického, sociálního a emocionálního učení u všech žáků",
+          "spolupráci s dalšími odborníky ve vzdělávání",
+          "efektivní vyučovací postupy v heterogenních třídách",
+          "vnímání žákovy odlišnosti"
+        ],
+        "correct": [0, 2]
+      },
+      {
+        "id": 32,
+        "question": "Volbu vyučovací metody významně ovlivňuje/í:",
+        "options": [
+          "charakter vědního oboru",
+          "rodinná výchova žáka",
+          "psychologické charakteristiky žáků a třídy jako celku",
+          "prostorové uspořádání místa výuky"
+        ],
+        "correct": [0, 2, 3]
+      },
+      {
+        "id": 33,
+        "question": "Zásada soustavnosti znamená:",
+        "options": [
+          "nové poznatky se opírají o předchozí a tvoří základnu pro následující poznatky",
+          "předkládání cílů vyučování žákům probíhá ve vhodné formě",
+          "osvojování vědomostí a dovedností musí probíhat v ucelené soustavě – logickém systému",
+          "učitel dbá na vhodný poměr mezi smyslovým a logickým poznáváním"
+        ],
+        "correct": [0, 2]
+      },
+      {
+        "id": 34,
+        "question": "Mezi problémy, které vznikají při hromadném vyučování, může patřit:",
+        "options": [
+          "náročnost pro pomalejší žáky",
+          "nerespektování různé zkušenostní úrovně žáků",
+          "nerespektování různé intelektuální úrovně žáků",
+          "nereagování na individuální potřeby žáků"
+        ],
+        "correct": [0, 1, 2, 3]
+      },
+      {
+        "id": 35,
+        "question": "Mezi tzv. monologické metody patří:",
+        "options": [
+          "výklad",
+          "přednáška",
+          "týmová přednáška",
+          "instruktáž"
+        ],
+        "correct": [0, 1, 2]
+      },
+      {
+        "id": 36,
+        "question": "Mezi základní komponenty kooperativního vyučování patří:",
+        "options": [
+          "využití interpersonálních a skupinových dovedností",
+          "individuální práce žáka",
+          "reflexe skupinové činnosti",
+          "pozitivní vzájemná závislost"
+        ],
+        "correct": [0, 2, 3]
+      },
+      {
+        "id": 37,
+        "question": "Mezi názorně demonstrační metody patří:",
+        "options": [
+          "situační metoda",
+          "projekce dynamická",
+          "projekce statická",
+          "praktické pracovní činnosti žáků"
+        ],
+        "correct": [1, 2]
+      },
+      {
+        "id": 38,
+        "question": "Cílem formativního hodnocení je:",
+        "options": [
+          "vyjádřit dosažení dlouhodobých cílů žáka",
+          "poskytnout čas pro osvojení učiva, prodloužit čas pro učení",
+          "vyjádřit, jak se žákovi podařilo splnit cíle předmětu na konci daného období",
+          "závěrečné hodnocení žáka"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 39,
+        "question": "Obecná didaktika:",
+        "options": [
+          "je základní pedagogická disciplína",
+          "je vymezována jako teorie vzdělávání a vyučování",
+          "se zabývá procesem vyučování a učení",
+          "zkoumá obecně platné vztahy a souvislosti vzdělávání a vyučování"
+        ],
+        "correct": [0, 1, 2, 3]
+      },
+      {
+        "id": 40,
+        "question": "Kurikulum není:",
+        "options": [
+          "vybavení školní třídy",
+          "vzdělávací program, projekt, plán",
+          "průběh studia a jeho obsah",
+          "obsah veškeré zkušenosti, kterou žáci získávají ve škole a v činnostech se školou souvisejících, její plánování a hodnocení"
+        ],
+        "correct": [0]
+      },
+      {
+        "id": 41,
+        "question": "Za organizační formu vyučování nepovažujeme:",
+        "options": [
+          "individualizované vyučování",
+          "frontální vyučování",
+          "týmové vyučování",
+          "diferencované vyučování"
+        ],
+        "correct": [3]
+      },
+      {
+        "id": 42,
+        "question": "Cílem individualizace výuky není snaha:",
+        "options": [
+          "respektovat individuální diference mezi žáky",
+          "aktivizovat žáka v procesu učení",
+          "o individuální inhibici procesu učení žáka",
+          "respektovat individuální zvláštnosti žáka"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 43,
+        "question": "Volbu vyučovací metody významně neovlivňuje/í:",
+        "options": [
+          "učební možnosti žáků a jejich osobnostní předpoklady",
+          "psychologické charakteristiky žáků a třídy jako celku",
+          "osobnost učitele",
+          "rodinná výchova žáka"
+        ],
+        "correct": [3]
+      },
+      {
+        "id": 44,
+        "question": "Mezi tzv. monologické metody nepatří:",
+        "options": [
+          "výklad",
+          "přednáška",
+          "diskuze",
+          "vyprávění"
+        ],
+        "correct": [2]
+      },
+      {
+        "id": 45,
+        "question": "Proaktivní chování učitele v oblasti třídního managementu indikuje aktivní rozhodovací proces učitele, který není charakterizován:",
+        "options": [
+          "pozitivní orientací na cíl",
+          "reaktivním chováním",
+          "záměrným plánováním",
+          "preventivním zaměřením"
+        ],
+        "correct": [1]
+      },
+      {
+        "id": 46,
+        "question": "Mezi hlavní činitele určující obsah vzdělávání patří:",
+        "options": [
+          "společenské potřeby",
+          "stav a rozvoj společenského poznání a praxe",
+          "rozvoj, možnosti, potřeby a zájmy žáka",
+          "vyučovací metody a organizace vyučování"
+        ],
+        "correct": [0, 1, 2]
+      },
+      {
+        "id": 47,
+        "question": "Za organizační formu vyučování považujeme:",
+        "options": [
+          "individualizované vyučování",
+          "frontální vyučování",
+          "týmové vyučování",
+          "inscenační vyučování"
+        ],
+        "correct": [0, 1, 2]
+      },
+      {
+        "id": 48,
+        "question": "Revidovaná taxonomie cílů v kognitivní oblasti podle B. S. Blooma, která byla přepracována pod vedením L. W. Andersona a D. R. Krathwohla, v dimenzi kognitivních procesů obsahuje tyto kategorie:",
+        "options": [
+          "vytvářet",
+          "aplikovat",
+          "zapamatovat si",
+          "porozumět"
+        ],
+        "correct": [0, 1, 2, 3]
+      },
+      {
+        "id": 49,
+        "question": "Revidovaná taxonomie cílů v kognitivní oblasti podle B. S. Blooma, která byla přepracována pod vedením L. W. Andersona a D. R. Krathwohla, v dimenzi znalostí obsahuje tyto kategorie:",
+        "options": [
+          "metakognitivní znalosti",
+          "znalosti hodnocení",
+          "znalosti faktů",
+          "znalosti postupů"
+        ],
+        "correct": [0, 2, 3]
+      }
+    ]
+  }
+}   
+
